@@ -5,7 +5,7 @@
 <!--
   GitHub social preview renderer. 1280x640 CSS px, captured at deviceScaleFactor 2 => 2560x1280.
   ?p=guard|convo|convostats|evalkit|plugins|tracine   ?style=phosphor (lead) | quiet (alternative)
-  Terminal text is real output: guard 1.5.0 (always-deny path), convo 2.1.0, eval-kit 0.1.0 README example.
+  Terminal text is real output: guard 2.0.0 (always-deny path), convo 2.1.0, eval-kit 0.1.0 README example.
 -->
 <style>
 @font-face{font-family:"Inter";src:url("../fonts/inter-latin-wght-normal.woff2") format("woff2");font-weight:100 900}
@@ -83,8 +83,8 @@ const cards = {
     name: 'guard', size: 150, tier: 'available',
     desc: 'safety hooks for Claude Code',
     tagline: 'Pre-execution, not <em>post-mortem.</em>',
-    bar: ['claude code', 'guard 1.5.0'], scrSize: 23.5,
-    // guard 1.5.0: `rm -rf /` hits the always-deny list (registry.py:749-751). No em dash in this path.
+    bar: ['claude code', 'guard 2.0.0'], scrSize: 23.5,
+    // guard 2.0.0: `rm -rf /` hits the always-deny list (registry.py:267-272, bash_command_validator.py:5731, :6518). No em dash in this path.
     scr:
 `<span class="hi">⏺</span> Bash(rm -rf /)
   <span class="lo" style="display:inline-block;width:1ch">⎿</span>  Error: guard

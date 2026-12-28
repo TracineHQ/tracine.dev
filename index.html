@@ -207,7 +207,7 @@ footer{border-top:1px solid var(--faint);margin-top:24px}
       <li>
         <article class="card" aria-labelledby="p-guard">
           <div class="card-top"><h3 id="p-guard">guard</h3><span class="badge b-available">Available</span></div>
-          <p>Stdlib-only safety hooks for Claude Code. Validates bash commands, protects credentials, enforces git discipline, scopes subagents, and guards protected files.</p>
+          <p>Stdlib-only safety hooks for Claude Code. Validates bash commands, enforces git discipline, scopes subagents, and guards protected files.</p>
           <ul class="chips" aria-label="Traits"><li>Zero deps</li><li>Claude Code plugin</li></ul>
           <div class="install"><code>/plugin marketplace add TracineHQ/plugins</code><code>/plugin install guard@tracine</code></div>
           <a class="gh" href="https://github.com/TracineHQ/guard" rel="noopener">View guard on GitHub <span aria-hidden="true">↗</span></a>
@@ -244,7 +244,7 @@ footer{border-top:1px solid var(--faint);margin-top:24px}
   <section id="why" class="wrap sec" aria-labelledby="why-title">
     <div class="sec-head"><span class="idx" aria-hidden="true">02</span><h2 id="why-title">Why Tracine</h2></div>
     <ul class="why">
-      <li><span class="n" aria-hidden="true">guard</span><h3>Pre-execution, not post-mortem</h3><p>Guard's hooks fire before the tool call. Block dangerous shell commands, credential exfiltration, and edits to protected files before they execute, not after.</p></li>
+      <li><span class="n" aria-hidden="true">guard</span><h3>Pre-execution, not post-mortem</h3><p>Guard's hooks fire before the tool call. Block dangerous shell commands and edits to protected files before they execute, not after.</p></li>
       <li><span class="n" aria-hidden="true">guard + convo</span><h3>Receipts, not recall</h3><p>Every Guard decision writes to JSONL. Every session writes to SQLite. Full-text search across what your agent actually did, not what it claimed it did.</p></li>
       <li><span class="n" aria-hidden="true">eval-kit</span><h3>Math, not vibes</h3><p>A 2.7-point bump on four runs is not a result. eval-kit sizes the runs before you test, gates CI on the verdict, and says "can't tell yet" when the data can't support a call. The math is checked against scipy in CI.</p></li>
     </ul>
